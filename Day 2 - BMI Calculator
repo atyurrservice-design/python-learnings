@@ -1,0 +1,13 @@
+def BMICalculator():
+    print("Welcome to the tip calculator!")
+    print("What as the total bill? $")
+    total_cost = float(input())
+    print(total_cost)
+    print("What percentage tip would you like to give? 10, 12, or 15?")
+    tip_percentage = float(input())/100 * total_cost
+    print("How many people to split the bill? ")
+    num_people = float(input())
+    split_per_person = (total_cost+tip_percentage)/num_people
+    print(f"Each Person should pay ${split_per_person}")
+
+BMICalculator()
